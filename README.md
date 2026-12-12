@@ -2,6 +2,8 @@
 
 # 🎄 Christmas & New Year Countdown — ESP32-S3 e-Paper
 
+<img src = "https://github.com/mariliahoshino/Christmas_Countdown_ESP32e-Paper/blob/main/images/Project_Countdown_ESP32S3ePaper_001.jpg?raw=true"  height="400" widht="600">
+
 An ultra-low-power, battery-operated countdown display built for the **Waveshare ESP32-S3-ePaper-1.54 / ESP32-S3-Touch-ePaper-1.54** development board. It connects to Wi-Fi briefly to synchronize the current date via NTP, calculates the remaining days until **Christmas** (automatically switching to **New Year's Day** after December 25), updates the e-Paper display, and enters **Deep Sleep** until the next midnight (`00:00:10`).
 
 ---
